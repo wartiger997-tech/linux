@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Kernel Craft — Operating Systems &amp; Linux from scratch</title>
+    <meta
+      name="description"
+      content="An interactive 3D course: build an operating system from a 512-byte boot sector to a scheduler, a filesystem and a shell — then do the same for Linux, from kernel boot to containers. Every idea is a 3D diagram you step through, with real code and commands you can run."
+    />
+    <meta name="author" content="Kernel Craft" />
+    <meta name="color-scheme" content="light dark" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kernel Craft — Operating Systems &amp; Linux from scratch" />
+    <meta
+      property="og:description"
+      content="An interactive 3D course: 8 modules, 29 lessons, 87 steps and 12 labs that take you from a 512-byte boot sector to a scheduler, a filesystem, a shell and Linux containers."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Kernel Craft — Operating Systems &amp; Linux from scratch" />
+    <meta
+      name="twitter:description"
+      content="Learn OS and Linux development from scratch with 3D diagrams, real code and hands-on labs."
+    />
+    <meta name="theme-color" content="#f4ebe0" />
+    <link
+      rel="icon"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='3' width='26' height='26' rx='6' fill='%23fcdcbd' stroke='%231d1b18' stroke-width='2'/%3E%3Cpath d='M9 12h14M9 16h14M9 20h8' stroke='%231d1b18' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E"
+    />
+    <script>
+      // Apply the saved theme before first paint so the page never flashes light.
+      try {
+        if (JSON.parse(localStorage.getItem('kc:theme')) === 'dark') {
+          document.documentElement.dataset.theme = 'dark';
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <noscript>
+      <div style="max-width: 560px; margin: 15vh auto; padding: 0 24px; font: 15px/1.5 ui-monospace, Menlo, monospace; color: #1d1b18">
+        <h1 style="font-size: 24px">Kernel Craft</h1>
+        <p>This course needs JavaScript: every lesson is an interactive 3D diagram.</p>
+      </div>
+    </noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

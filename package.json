@@ -1,0 +1,32 @@
+{
+  "name": "kernel-craft",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Kernel Craft — an interactive 3D course on operating systems and Linux from scratch",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "validate": "node scripts/validate.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "audit": "node scripts/audit.mjs",
+    "features": "node scripts/features.mjs",
+    "test": "npm run validate",
+    "build-test": "node scripts/build-test.mjs",
+    "scroll-test": "node scripts/scroll-test.mjs",
+    "track-test": "node scripts/track-test.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.169.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^5.4.10"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
